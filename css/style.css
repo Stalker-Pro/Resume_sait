@@ -1,0 +1,78 @@
+/*BASIC PRESET*/
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  box-sizing: border-box;
+}
+
+/*BASIC PRESET*/
+.content-main {
+  max-width: 80rem;
+  margin: 1rem auto;
+  height: 90rem;
+  font-size: 2.1rem;
+  display: grid;
+  grid-template-columns: 1fr 1.8fr;
+  position: relative;
+}
+.content-main .line {
+  height: 2px;
+  width: 100%;
+  background-color: rgb(255, 250, 250);
+}
+.content-main .part {
+  margin-bottom: 1rem;
+}
+.content-main-one {
+  background-color: rgb(17, 78, 190);
+  display: grid;
+  grid-template-rows: 1fr 0.1fr 0.1fr 0.1fr 0.1fr;
+  padding: 1rem 4rem;
+  color: white;
+}
+.content-main-one p {
+  font-size: 1.7rem;
+  margin-top: 1rem;
+}
+.content-main-one [class*=university] p {
+  margin: 0;
+}
+.content-main-one [class*=university] p:not(:first-child) {
+  padding-left: 2rem;
+  margin-bottom: 1rem;
+}
+.content-main-one::selection {
+  color: black;
+  background-color: grey;
+}
+.content-main-two {
+  background-color: rgb(168, 161, 163);
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr 1fr;
+  padding: 2rem 4rem;
+}
+.content-main-two .content-fio {
+  text-align: center;
+  margin: 10% 0;
+  font-size: 4rem;
+}
+.content-main-two .content-work {
+  margin-top: 2rem;
+}
+.content-main-two .line {
+  background-color: rgb(17, 78, 190);
+  width: 50%;
+  margin: 0 0 1rem 0;
+}
+
+/*# sourceMappingURL=style.css.map */

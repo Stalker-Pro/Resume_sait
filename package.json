@@ -1,0 +1,17 @@
+{
+	"name": "portfolio",
+	"version": "1.0.0",
+	"description": "this a portfolio sait",
+	"license": "ISC",
+	"author": "Andrew_T",
+	"type": "commonjs",
+	"main": "index.js",
+	"scripts": {
+		"compile:sass": "sass scss/style.scss css/style.css -w"
+	},
+	"dependencies": {
+		"live": "^0.1.19",
+		"sass": "^1.91.0",
+		"server": "^1.0.42"
+	}
+}
